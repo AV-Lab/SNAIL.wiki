@@ -3,7 +3,7 @@ Here we provide details about our platforms (Segway, Nissan Leaf, EasyMile), and
 
 # Platforms
 ## Segway Platform
-All instructions are provided here to access and control [the Segway platform](Segway-Platform).
+All instructions are provided here to access and control the [Segway platform](Segway-Platform).
 
 ## Segway Simulation Platform on Gazebo
 The simulator should replicate the same configurations as the real robot. Instructions provided [here](Segway-Gazibo-Simulator).
