@@ -8,6 +8,11 @@ All instructions are provided here to access and control [the Segway platform](S
 ## Segway Simulation Platform on Gazebo
 The simulator should replicate the same configurations as the real robot. Instructions provided [here](Segway-Gazibo-Simulator).
 
+## EasyMile Platform
+TODO
+
+## Nissan Leaf Platform 
+TODO
 
 # Repos
 Please provide a description of each of your repos here.
